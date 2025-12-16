@@ -9,8 +9,8 @@ This is a Java Swing GUI application that allows users to upload CSV files and p
 - **Course**: Graph Theory
 - **Project Title**: Java GUI-Based Collection Framework Operations
 - **Student 1**: Muhammad Osman **Roll No.**: 2k22-bscs-441
-- **Student 1**: Muzammil Khan **Roll No.**: 2k22-bscs-453
-- **Student 1**: Saqib Ahmad Siddique **Roll No.**: 2k22-bscs-425
+- **Student 2**: Muzammil Khan **Roll No.**: 2k22-bscs-453
+- **Student 3**: Saqib Ahmad Siddique **Roll No.**: 2k22-bscs-425
 
 ## Features
 
